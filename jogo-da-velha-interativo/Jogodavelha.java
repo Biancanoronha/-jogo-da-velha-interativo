@@ -73,7 +73,7 @@ class JogoDaVelha
             System.out.println("O jogo terminou empatado.");
         }
 
-        System.out.println("Criado por [SEU NOME]");
+        System.out.println("Criado por Bianca Teixeira");
 
         scanner.close();
     }
